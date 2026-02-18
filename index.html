@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Notes</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+:root {
+    --purple: #2e1a47;
+    --green: #0f3d3e;
+    --yellow: #f7c948;
+    --white: #ffffff;
+    --light: #f4f4f4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: var(--white);
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: var(--purple);
+    padding: 15px 50px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--yellow);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--white);
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a i {
+    margin-right: 8px;
+}
+
+nav ul li a:hover {
+    color: var(--yellow);
+}
+
+/* SECTION */
+section {
+    padding: 120px 50px 80px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--purple);
+}
+
+/* HOME */
+.hero {
+    background: linear-gradient(to right, var(--purple), var(--green));
+    color: white;
+    text-align: center;
+    padding: 150px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 18px;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+}
+
+.about img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+/* SUBJECT GRID */
+.subject-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.subject {
+    background: var(--green);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.subject:hover {
+    background: var(--purple);
+    transform: translateY(-5px);
+}
+
+/* LANGUAGES */
+.languages {
+    text-align: center;
+    font-size: 18px;
+}
+
+/* CONTACT */
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.contact-form button {
+    background: var(--yellow);
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.contact-form button:hover {
+    background: var(--purple);
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    background: var(--purple);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">Smart Notes</div>
+<ul>
+<li><a href="#home"><i class="fas fa-home"></i>Home</a></li>
+<li><a href="#about"><i class="fas fa-info-circle"></i>About</a></li>
+<li><a href="#subjects"><i class="fas fa-book"></i>Subjects</a></li>
+<li><a href="#languages"><i class="fas fa-globe"></i>Languages</a></li>
+<li><a href="#contact"><i class="fas fa-envelope"></i>Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+<h1>Welcome to Smart Notes ✍️</h1>
+<p>
+Smart Notes is a learning platform made for students, kids, and teachers who want clear, simple, and effective handwritten study material.
+We provide carefully prepared handwritten notes, infographics, presentations, slides, and educational videos to help learners understand concepts faster and prepare confidently for exams.
+</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Smart Notes</h2>
+<div class="about">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Study Image">
+<div class="about-text">
+<p>
+Smart Notes provides handwritten notes, infographics, presentations, slides, pictographs for school, college, university, and competitive exams. All types of topics are included.
+</p>
+<p>
+Our goal is to make learning simple, clear, and affordable.
+</p>
+</div>
+</div>
+</section>
+
+<!-- SUBJECTS -->
+<section id="subjects">
+<h2>Subjects</h2>
+<div class="subject-grid">
+<div class="subject">Maths</div>
+<div class="subject">Science</div>
+<div class="subject">English</div>
+<div class="subject">Hindi</div>
+<div class="subject">Social Studies</div>
+<div class="subject">History</div>
+<div class="subject">Geography</div>
+<div class="subject">Political Science</div>
+<div class="subject">Business Studies</div>
+<div class="subject">Physical Chemistry</div>
+<div class="subject">Organic Chemistry</div>
+<div class="subject">Inorganic Chemistry</div>
+</div>
+<p style="text-align:center; margin-top:20px;">All types of topics are covered under each subject.</p>
+</section>
+
+<!-- LANGUAGES -->
+<section id="languages">
+<h2>Languages</h2>
+<div class="languages">
+<p>English | Hindi | Punjabi | Bengali</p>
+<p>Study materials are available in multiple languages for student comfort. Notes will be delivered on time.</p>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Us</h2>
+<p style="text-align:center;">Email: smartnotes2285@gmail.com</p>
+
+<div class="contact-form">
+<form onsubmit="showPopup(event)">
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email" required>
+<input type="text" placeholder="Subject" required>
+<textarea rows="5" placeholder="Message" required></textarea>
+<button type="submit">Submit</button>
+</form>
+</div>
+
+<!-- Google Form Embed (Replace YOUR_GOOGLE_FORM_LINK) -->
+<div style="margin-top:40px; text-align:center;">
+<iframe src="YOUR_GOOGLE_FORM_EMBED_LINK"
+width="100%" height="500" frameborder="0">Loading…</iframe>
+</div>
+</section>
+
+<footer>
+<p><strong>Smart Notes</strong></p>
+<p>Clear. Simple. Effective Learning.</p>
+<p>Email: smartnotes2285@gmail.com</p>
+</footer>
+
+<script>
+function showPopup(event) {
+    event.preventDefault();
+    alert("Thank you for contacting Smart Notes! We will reach you soon.");
+}
+</script>
+
+</body>
+</html>
